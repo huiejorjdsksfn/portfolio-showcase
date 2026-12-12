@@ -26,7 +26,7 @@ export const Route = createFileRoute("/")({
 const projects = [
   {
     name: "SokoMtaani",
-    url: "https://sokopos.edgeone.app",
+    url: "https://sokopos.edgeone.dev/",
     tagline: "Smart POS for modern Kenyan businesses",
     blurb: "A point-of-sale platform built for African retailers. Manage sales, inventory, and payments with M-Pesa integration, stock tracking, and analytics — simple enough for any shop, powerful enough to grow with the business.",
     stack: ["React", "Tailwind", "M-Pesa"],
@@ -34,7 +34,7 @@ const projects = [
   },
   {
     name: "EL5 MediProcure",
-    url: "https://procurbosse.edgeone.app",
+    url: "https://procurbosse.edgeone.dev/",
     tagline: "Health procurement system — Embu Level 5",
     blurb: "A secure procurement and vendor management platform designed for hospital operations. Tracks requisitions, suppliers, and approvals with role-based access — built around the realities of clinical purchasing.",
     stack: ["React", "TypeScript", "PWA"],
@@ -184,7 +184,7 @@ function Index() {
               I'm currently leading IT desk operations at the <strong className="text-primary">Anglican Church of Kenya</strong>, where I support 50+ users across hardware, software, and network issues — from crimping cables to deploying workstations to running live AV for services.
             </p>
             <p>
-              Earlier in 2025 I completed an industrial attachment in the ICT department at <strong className="text-primary">Embu Level 5 Hospital</strong>, handling MIS support, printer fleets across wards, and the careful work of operating inside a clinical environment governed by Kenya's Data Protection Act.
+              Earlier in 2026 I completed an industrial attachment in the ICT department at <strong className="text-primary">Embu Level 5 Hospital</strong>, handling MIS support, printer fleets across wards, and the careful work of operating inside a clinical environment governed by Kenya's Data Protection Act.
             </p>
             <p className="text-muted-foreground">
               On the side, I build web applications — practical tools for retail, procurement, and operations teams. I like systems that are calm under pressure and software that respects the people using it.
